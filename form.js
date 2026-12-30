@@ -80,11 +80,52 @@ f.onsubmit=async e=>{
  for(const [k,v] of new URLSearchParams(location.search))if(/^utm_[a-z_]+$/.test(k))data.set(k,v)
  try{
   if(APPS_SCRIPT_URL){
-   const payload={}
-   for(const [key,value] of data.entries())if(typeof value==='string'&&key!=='csrf'&&key!=='ref')payload[key]=payload[key]?payload[key]+' | '+value:value
-   const res=await fetch(APPS_SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)})
-   if(res.type==='opaque'||res.ok)return show(5)
+  const payload={}
+
+  for(const [key,value] of data.entries()){
+    if(typeof value==='string' && key!=='csrf' && key!=='ref'){
+      payload[key]=payload[key]
+        ? payload[key]+' | '+value
+        : value
+    }
   }
+
+  payload.photos=[]
+
+  for(const k in photos){
+    for(const file of photos[k]){
+      const base64=await new Promise((resolve,reject)=>{
+        const reader=new FileReader()
+
+        reader.onload=()=>{
+          resolve(String(reader.result).split(',')[1])
+        }
+
+        reader.onerror=reject
+        reader.readAsDataURL(file)
+      })
+
+      payload.photos.push({
+        name:file.name,
+        type:file.type,
+        data:base64
+      })
+    }
+  }
+
+  const res=await fetch(APPS_SCRIPT_URL,{
+    method:'POST',
+    mode:'no-cors',
+    headers:{
+      'Content-Type':'text/plain;charset=utf-8'
+    },
+    body:JSON.stringify(payload)
+  })
+
+  if(res.type==='opaque' || res.ok){
+    return show(5)
+  }
+}
   const res=await fetch('/envoyer',{method:'POST',body:data})
   if(res.ok&&(await res.json()).ref===data.get('ref'))return show(5)
   err.textContent=[413,422].includes(res.status)?'Reviens à l’étape 2 pour retirer ou réduire les photos.':res.status===403?'Session expirée. Recharge la page.':'Enregistrement impossible. Vérifie tes réponses ou réessaie plus tard.'
