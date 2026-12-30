@@ -1,3 +1,4 @@
+// Mise à jour publication
 const APPS_SCRIPT_URL='https://script.google.com/macros/s/AKfycbxoLJU-zg3w_vRqisRG4Y1oNdpHaro0yKYOUnOXZFZG7UD6Hx9nWuNWUlD_wEEoG0_2xA/exec'
 const $=s=>document.querySelector(s),f=$('form'),steps=[...document.querySelectorAll('section')],err=$('[role=alert]'),next=$('#next'),back=$('.back')
 let page=0, busy=false
