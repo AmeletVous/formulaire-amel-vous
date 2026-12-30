@@ -1,0 +1,627 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rendez-vous · Amel & Vous</title><link rel="icon" href="static/logo.webp"><link rel="stylesheet" href="static/a.css"><body>
+<header><img src="static/logo.webp" alt="Amel & Vous"><b>Ma demande de rendez-vous</b></header>
+
+
+<main id="intro"><article>
+<h1>Et si on prenait un<br>moment pour toi&thinsp;?</h1>
+<em>Une parenthèse dédiée à tes cheveux.</em>
+<p>Quelques informations suffisent pour me permettre de préparer notre rencontre et de te proposer une prestation adaptée à tes envies.</p>
+<p>Je reviendrai ensuite personnellement vers toi pour convenir de notre rendez-vous.</p>
+<button id=start>Demander mon rendez-vous <span>→</span></button>
+<small>4 étapes · Environ 2 à 3 minutes</small>
+<footer>Ton rendez-vous sera définitif uniquement après ma confirmation.</footer>
+</article></main>
+<form hidden class=card novalidate><input type=hidden name=csrf value="10474862047544b0a88e44dac57c8f9c"><input type=hidden name=ref value="5c819beead89422680171c706171aaf3">
+
+
+<section hidden>
+<b>Étape 1 sur 4</b><div class=bar><div style="width:25%"></div></div>
+<h2 tabindex="-1">Faisons connaissance</h2><small>* Réponse obligatoire</small>
+<div class="grid">
+
+<fieldset id="prenom" class="" ><legend>Prénom *</legend>
+
+
+
+
+<input aria-label="Prénom" name="prenom" autocomplete="given-name" type="text" maxlength=150 required >
+
+</fieldset>
+
+
+<fieldset id="nom" class="" ><legend>Nom *</legend>
+
+
+
+
+<input aria-label="Nom" name="nom" autocomplete="family-name" type="text" maxlength=150 required >
+
+</fieldset>
+
+
+<fieldset id="tel" class="" ><legend>Numéro de téléphone *</legend>
+
+
+
+
+<input aria-label="Numéro de téléphone" name="tel" autocomplete="tel" type="tel" maxlength=150 required >
+
+</fieldset>
+
+
+<fieldset id="email" class="" ><legend>Adresse email *</legend>
+
+
+
+
+<input aria-label="Adresse email" name="email" autocomplete="email" type="email" maxlength=150 required >
+
+</fieldset>
+
+
+<fieldset id="rue" class="wide" ><legend>Numéro et nom de rue *</legend>
+
+
+
+
+<input aria-label="Numéro et nom de rue" name="rue" autocomplete="address-line1" type="text" maxlength=150 required >
+
+</fieldset>
+
+
+<fieldset id="cp" class="" ><legend>Code postal *</legend>
+
+
+
+
+<input aria-label="Code postal" name="cp" autocomplete="postal-code" type="text" maxlength=150 required inputmode=numeric pattern="[0-9]{5}">
+
+</fieldset>
+
+
+<fieldset id="ville" class="" ><legend>Ville *</legend>
+
+
+
+
+<input aria-label="Ville" name="ville" autocomplete="address-level2" type="text" maxlength=150 required >
+
+</fieldset>
+
+
+<fieldset id="complement" class="wide" ><legend>Complément d&#39;adresse : bâtiment, entrée, appartement… </legend>
+
+
+
+
+<input aria-label="Complément d&#39;adresse : bâtiment, entrée, appartement…" name="complement" autocomplete="address-line2" type="text" maxlength=150  >
+
+</fieldset>
+
+</div>
+<aside>Si la porte d’entrée de ton immeuble ou ton portail s’ouvre avec un code, ne l’indique pas ici. Tu pourras me le communiquer quand nous confirmerons le rendez-vous.</aside>
+
+
+</section>
+
+<section hidden>
+<b>Étape 2 sur 4</b><div class=bar><div style="width:50%"></div></div>
+<h2 tabindex="-1">Tes cheveux et tes envies</h2><small>* Réponse obligatoire</small>
+<div class="">
+
+<fieldset id="service" class="" ><legend>Quelle prestation souhaites-tu ? *</legend>
+
+
+
+
+<div class=options>
+
+<strong class=wide>Les Instants</strong>
+<label class=choice><input type="radio" name="service" value="L&#39;Instant Coiffage">L&#39;Instant Coiffage</label>
+
+
+<label class=choice><input type="radio" name="service" value="L&#39;Instant Douceur">L&#39;Instant Douceur</label>
+
+
+<label class=choice><input type="radio" name="service" value="L&#39;Instant Précieux">L&#39;Instant Précieux</label>
+
+<strong class=wide>Les Rituels</strong>
+<label class=choice><input type="radio" name="service" value="Le Rituel Essentiel">Le Rituel Essentiel</label>
+
+
+<label class=choice><input type="radio" name="service" value="Le Rituel Apaisant">Le Rituel Apaisant</label>
+
+
+<label class=choice><input type="radio" name="service" value="Le Rituel d&#39;Exception">Le Rituel d&#39;Exception</label>
+
+<strong class=wide>Autres possibilités</strong>
+<label class=choice><input type="radio" name="service" value="Coiffage sur mesure">Coiffage sur mesure</label>
+
+
+<label class=choice><input type="radio" name="service" value="J&#39;aimerais être conseillée">J&#39;aimerais être conseillée</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="conseil" class="wide" hidden><legend>Parle-moi de tes envies </legend>
+<small>Tu hésites entre plusieurs prestations ou tu ne sais pas encore laquelle te conviendrait le mieux ? Raconte-moi ce que tu recherches et pose-moi toutes tes questions. Je pourrai ainsi te conseiller et te proposer la prestation la plus adaptée à tes besoins.</small>
+
+
+<textarea  name="conseil" aria-label="Parle-moi de tes envies" placeholder="Tes envies, tes hésitations, tes questions…" maxlength=1500></textarea>
+</fieldset>
+
+
+<fieldset id="avec" class="" ><legend>Souhaites-tu également une coupe ? *</legend>
+
+
+
+
+<div class=options>
+
+
+<label class=choice><input type="radio" name="avec" value="Oui">Oui</label>
+
+
+<label class=choice><input type="radio" name="avec" value="Non">Non</label>
+
+
+<label class=choice><input type="radio" name="avec" value="Je ne sais pas encore">Je ne sais pas encore</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="longueur" class="" ><legend>Quelle est la longueur de tes cheveux ? *</legend>
+
+
+
+
+<div class=options>
+
+
+<label class=choice><input type="radio" name="longueur" value="Courts">Courts</label>
+
+
+<label class=choice><input type="radio" name="longueur" value="Mi-longs">Mi-longs</label>
+
+
+<label class=choice><input type="radio" name="longueur" value="Longs">Longs</label>
+
+
+<label class=choice><input type="radio" name="longueur" value="Très longs">Très longs</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="nature" class="" ><legend>Quelle est la nature de tes cheveux au naturel ? *</legend>
+
+<small>Sans brushing ni lissage.</small>
+
+
+<div class=options>
+
+
+<label class=choice><input type="radio" name="nature" value="Lisses">Lisses</label>
+
+
+<label class=choice><input type="radio" name="nature" value="Ondulés">Ondulés</label>
+
+
+<label class=choice><input type="radio" name="nature" value="Bouclés">Bouclés</label>
+
+
+<label class=choice><input type="radio" name="nature" value="Frisés">Frisés</label>
+
+
+<label class=choice><input type="radio" name="nature" value="Crépus">Crépus</label>
+
+
+<label class=choice><input type="radio" name="nature" value="Je ne sais pas">Je ne sais pas</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="densite" class="" ><legend>Comment décrirais-tu ta chevelure ? *</legend>
+
+
+
+
+<div class=options>
+
+
+<label class=choice><input type="radio" name="densite" value="Peu dense">Peu dense</label>
+
+
+<label class=choice><input type="radio" name="densite" value="Moyennement dense">Moyennement dense</label>
+
+
+<label class=choice><input type="radio" name="densite" value="Très dense">Très dense</label>
+
+
+<label class=choice><input type="radio" name="densite" value="Je ne sais pas">Je ne sais pas</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="densite_autre" class="wide" hidden><legend>Décris-moi tes cheveux avec tes mots </legend>
+<small>Si tu le souhaites, décris-moi simplement tes cheveux avec tes propres mots. Sinon, aucun souci, nous en discuterons ensemble.</small>
+
+
+<textarea  name="densite_autre" aria-label="Décris-moi tes cheveux avec tes mots" placeholder="Tes cheveux, leur volume, leur épaisseur…" maxlength=1500></textarea>
+</fieldset>
+
+
+<fieldset id="coiffage" class="" ><legend>Quel résultat souhaites-tu obtenir en termes de coiffage ? *</legend>
+<small>Pense au rendu de ton brushing : volume, mouvement, douceur, lissage, ondulations…</small>
+
+<small>Plusieurs réponses possibles</small>
+
+<div class=options>
+
+
+<label class=choice><input type="checkbox" name="coiffage" value="Lisse">Lisse</label>
+
+
+<label class=choice><input type="checkbox" name="coiffage" value="Souplesse et mouvement">Souplesse et mouvement</label>
+
+
+<label class=choice><input type="checkbox" name="coiffage" value="Wavy">Wavy</label>
+
+
+<label class=choice><input type="checkbox" name="coiffage" value="Boucles">Boucles</label>
+
+
+<label class=choice><input type="checkbox" name="coiffage" value="Volume">Volume</label>
+
+
+<label class=choice><input type="checkbox" name="coiffage" value="Attache ou tresse">Attache ou tresse</label>
+
+
+<label class=choice><input type="checkbox" name="coiffage" value="J&#39;aimerais être conseillée">J&#39;aimerais être conseillée</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="coiffage_conseil" class="wide" hidden><legend>Parle-moi du coiffage dont tu as envie </legend>
+<small>Si tu le souhaites, décris-moi le résultat que tu aimerais obtenir, même s&#39;il ne figure pas parmi les choix proposés. Tu peux aussi laisser ce champ vide, nous en discuterons ensemble.</small>
+
+
+<textarea  name="coiffage_conseil" aria-label="Parle-moi du coiffage dont tu as envie" placeholder="Tes envies de coiffage, tes inspirations…" maxlength=1500></textarea>
+</fieldset>
+
+
+<fieldset id="envies" class="" ><legend>Des envies ou des précisions particulières ? </legend>
+<small>Décris en quelques mots ce que tu souhaites obtenir ou, au contraire, ce que tu souhaites éviter.</small>
+
+
+<textarea  name="envies" aria-label="Des envies ou des précisions particulières ?" placeholder="" maxlength=1500></textarea>
+</fieldset>
+
+
+<fieldset id="coupe" class="" ><legend>Quel résultat souhaites-tu obtenir en termes de coupe ? </legend>
+<small>Décris en quelques mots la coupe que tu souhaites réaliser. Si tu as du mal à exprimer tes envies, tu peux simplement me transmettre une photo d&#39;inspiration.</small>
+
+
+<textarea  name="coupe" aria-label="Quel résultat souhaites-tu obtenir en termes de coupe ?" placeholder="" maxlength=1500></textarea>
+</fieldset>
+
+</div>
+
+<h3>Tes cheveux et tes inspirations</h3><p>Pour m&#39;aider à mieux comprendre tes envies, tu peux me transmettre une photo récente de tes cheveux, ainsi que des photos des résultats que tu souhaites obtenir ou éviter.</p>
+<small>Facultatif · JPEG, PNG, WebP ou HEIC · 10 Mo et 26 Mpx par image, 30 Mo au total · 5 inspirations maximum</small>
+
+<label class=upload>＋ Ajouter une photo de mes cheveux<input type=file id="cheveux" accept="image/jpeg,image/png,image/webp,.heic,.heif" ></label><div id="cheveuxView"></div>
+
+<label class=upload>＋ Ajouter mes photos d&#39;inspiration<input type=file id="inspiration" accept="image/jpeg,image/png,image/webp,.heic,.heif" multiple></label><div id="inspirationView"></div>
+<small>Tu pourras également me transmettre tes photos directement sur WhatsApp après l&#39;envoi de ta demande.</small>
+
+</section>
+
+<section hidden>
+<b>Étape 3 sur 4</b><div class=bar><div style="width:75%"></div></div>
+<h2 tabindex="-1">Préparons ma venue</h2><small>* Réponse obligatoire</small>
+<div class="">
+
+<fieldset id="logement" class="" ><legend>Tu habites dans une maison, un appartement ou un autre type de logement ? *</legend>
+
+
+
+
+<div class=options>
+
+
+<label class=choice><input type="radio" name="logement" value="Maison">Maison</label>
+
+
+<label class=choice><input type="radio" name="logement" value="Appartement">Appartement</label>
+
+
+<label class=choice><input type="radio" name="logement" value="Autre">Autre</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="logement_autre" class="" ><legend>Dans quel type de lieu se déroulera le rendez-vous ? *</legend>
+
+
+
+<textarea required name="logement_autre" aria-label="Dans quel type de lieu se déroulera le rendez-vous ?" placeholder="" maxlength=1500></textarea>
+</fieldset>
+
+
+<fieldset id="etage" class="" ><legend>À quel étage se situe ton logement ? *</legend>
+
+
+
+
+<div class=options>
+
+
+<label class=choice><input type="radio" name="etage" value="Rez-de-chaussée">Rez-de-chaussée</label>
+
+
+<label class=choice><input type="radio" name="etage" value="1er étage">1er étage</label>
+
+
+<label class=choice><input type="radio" name="etage" value="2e étage">2e étage</label>
+
+
+<label class=choice><input type="radio" name="etage" value="3e étage">3e étage</label>
+
+
+<label class=choice><input type="radio" name="etage" value="4e étage">4e étage</label>
+
+
+<label class=choice><input type="radio" name="etage" value="5e étage ou plus">5e étage ou plus</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="marches" class="" ><legend>Y a-t-il des marches ou des escaliers à franchir entre la rue et ta porte ? *</legend>
+
+
+<small>Plusieurs réponses possibles</small>
+
+<div class=options>
+
+
+<label class=choice><input type="checkbox" name="marches" value="Aucune marche">Aucune marche</label>
+
+
+<label class=choice><input type="checkbox" name="marches" value="Quelques marches">Quelques marches</label>
+
+
+<label class=choice><input type="checkbox" name="marches" value="Un escalier">Un escalier</label>
+
+
+<label class=choice><input type="checkbox" name="marches" value="Autre">Autre</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="marches_autre" class="" ><legend>Peux-tu préciser comment accéder à ta porte ? *</legend>
+
+
+
+<textarea required name="marches_autre" aria-label="Peux-tu préciser comment accéder à ta porte ?" placeholder="" maxlength=1500></textarea>
+</fieldset>
+
+
+<fieldset id="ascenseur" class="" ><legend>Y a-t-il un ascenseur que je peux utiliser pour accéder à ton logement ? *</legend>
+
+
+
+
+<div class=options>
+
+
+<label class=choice><input type="radio" name="ascenseur" value="Oui">Oui</label>
+
+
+<label class=choice><input type="radio" name="ascenseur" value="Non">Non</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="parking" class="" ><legend>Quelles sont les possibilités de stationnement ? *</legend>
+
+
+<small>Plusieurs réponses possibles</small>
+
+<div class=options>
+
+
+<label class=choice><input type="checkbox" name="parking" value="Stationnement privé disponible">Stationnement privé disponible</label>
+
+
+<label class=choice><input type="checkbox" name="parking" value="Stationnement gratuit">Stationnement gratuit</label>
+
+
+<label class=choice><input type="checkbox" name="parking" value="Stationnement payant">Stationnement payant</label>
+
+
+<label class=choice><input type="checkbox" name="parking" value="Stationnement difficile">Stationnement difficile</label>
+
+
+<label class=choice><input type="checkbox" name="parking" value="Je ne sais pas">Je ne sais pas</label>
+
+
+<label class=choice><input type="checkbox" name="parking" value="Autre">Autre</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="parking_autre" class="" ><legend>Où pourrai-je me garer ? </legend>
+<small>Facultatif</small>
+
+
+<textarea  name="parking_autre" aria-label="Où pourrai-je me garer ?" placeholder="" maxlength=1500></textarea>
+</fieldset>
+
+
+<fieldset id="animaux" class="" ><legend>Des animaux seront-ils présents lors de notre rendez-vous ? *</legend>
+
+
+<small>Plusieurs réponses possibles</small>
+
+<div class=options>
+
+
+<label class=choice><input type="checkbox" name="animaux" value="Non">Non</label>
+
+
+<label class=choice><input type="checkbox" name="animaux" value="Chat">Chat</label>
+
+
+<label class=choice><input type="checkbox" name="animaux" value="Chien">Chien</label>
+
+
+<label class=choice><input type="checkbox" name="animaux" value="Autre">Autre</label>
+</div>
+
+</fieldset>
+<aside hidden id=cat><strong>Une petite attention avant notre rendez-vous…</strong><p>Les chats et moi sommes amis, mais de loin.</p><p>Si tu en possèdes un, je te remercie de bien vouloir l&#39;installer dans une pièce séparée pendant toute la durée de notre rendez-vous.</p><p>Merci pour ta compréhension. 🤍</p></aside>
+
+<fieldset id="animaux_autre" class="" ><legend>Quel autre animal sera présent ? </legend>
+<small>Facultatif</small>
+
+
+<textarea  name="animaux_autre" aria-label="Quel autre animal sera présent ?" placeholder="" maxlength=1500></textarea>
+</fieldset>
+
+
+<fieldset id="details" class="" ><legend>Y a-t-il des particularités à me signaler ? </legend>
+<small>Accessibilité, installation, stationnement ou toute autre information utile à la préparation de notre rendez-vous.</small>
+
+
+<textarea  name="details" aria-label="Y a-t-il des particularités à me signaler ?" placeholder="" maxlength=1500></textarea>
+</fieldset>
+
+</div>
+
+
+
+</section>
+
+<section hidden>
+<b>Étape 4 sur 4</b><div class=bar><div style="width:100%"></div></div>
+<h2 tabindex="-1">Tes disponibilités</h2><small>* Réponse obligatoire</small>
+<div class="">
+
+<fieldset id="jours" class="" ><legend>Quels jours te conviendraient le mieux ? *</legend>
+
+
+<small>Plusieurs réponses possibles</small>
+
+<div class=options>
+
+
+<label class=choice><input type="checkbox" name="jours" value="Lundi">Lundi</label>
+
+
+<label class=choice><input type="checkbox" name="jours" value="Mardi">Mardi</label>
+
+
+<label class=choice><input type="checkbox" name="jours" value="Mercredi">Mercredi</label>
+
+
+<label class=choice><input type="checkbox" name="jours" value="Jeudi">Jeudi</label>
+
+
+<label class=choice><input type="checkbox" name="jours" value="Vendredi">Vendredi</label>
+
+
+<label class=choice><input type="checkbox" name="jours" value="Je suis flexible">Je suis flexible</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="moment" class="" ><legend>À quel moment de la journée ? *</legend>
+
+
+<small>Plusieurs réponses possibles</small>
+
+<div class=options>
+
+
+<label class=choice><input type="checkbox" name="moment" value="Matin">Matin</label>
+
+
+<label class=choice><input type="checkbox" name="moment" value="Après-midi">Après-midi</label>
+
+
+<label class=choice><input type="checkbox" name="moment" value="Je suis flexible">Je suis flexible</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="date" class="" ><legend>Une date précise ou une préférence horaire ? </legend>
+
+
+
+<textarea  name="date" aria-label="Une date précise ou une préférence horaire ?" placeholder="" maxlength=1500></textarea>
+</fieldset>
+
+
+<fieldset id="source" class="" ><legend>Comment as-tu découvert Amel &amp; Vous ? *</legend>
+
+
+
+
+<div class=options>
+
+
+<label class=choice><input type="radio" name="source" value="Instagram">Instagram</label>
+
+
+<label class=choice><input type="radio" name="source" value="Google">Google</label>
+
+
+<label class=choice><input type="radio" name="source" value="Recommandation">Recommandation</label>
+
+
+<label class=choice><input type="radio" name="source" value="Flyer">Flyer</label>
+
+
+<label class=choice><input type="radio" name="source" value="Autre">Autre</label>
+</div>
+
+</fieldset>
+
+
+<fieldset id="source_autre" class="" ><legend>Peux-tu préciser comment tu as découvert Amel &amp; Vous ? *</legend>
+
+
+
+<textarea required name="source_autre" aria-label="Peux-tu préciser comment tu as découvert Amel &amp; Vous ?" placeholder="" maxlength=1500></textarea>
+</fieldset>
+
+</div>
+
+
+<label class="choice newsletter"><input type=checkbox name=news>Je souhaite recevoir les conseils capillaires, les nouveautés et les attentions exclusives d&#39;Amel &amp; Vous par email.</label>
+<aside>Tes coordonnées, tes réponses et tes photos servent à préparer et gérer notre rendez-vous. Aucune photo ne sera publiée sans autorisation distincte.
+<details><summary>Politique de confidentialité</summary><p>Version d’essai réservée aux données fictives. Seule Amel consulte les demandes dans l’espace privé. Le traitement prépare la prestation demandée. La newsletter repose sur ton consentement, révocable à tout moment. Tu peux demander accès, correction ou suppression auprès d’Amel et saisir la CNIL. Coordonnées, hébergement et durée de conservation à préciser avant ouverture.</p></details></aside>
+<small>Ton rendez-vous sera définitif uniquement après ma confirmation.</small>
+</section>
+<div role=alert></div><nav><button type=button class=back>Retour</button><button id=next>Continuer</button></nav>
+</form>
+<main hidden id=merci class=card><img width=130 src="static/plume.webp" alt=""><h2 tabindex="-1">Merci pour ta demande !</h2><em>Notre rencontre se prépare…</em>
+<p>Je vais prendre le temps de découvrir tes envies et tes disponibilités. Je te recontacterai sous 24 h pour organiser ensemble ton rendez-vous.</p><p>Tu peux également me transmettre tes photos ou tes inspirations directement sur WhatsApp.</p><p>À très bientôt,<br>Amel</p>
+<small>Référence 5c819beead</small>
+<a class=btn href="https://wa.me/?text=Bonjour%20Amel%2C%20je%20viens%20de%20transmettre%20ma%20demande%20de%20rendez-vous%20et%20je%20souhaite%20te%20communiquer%20quelques%20photos%20ou%20informations%20compl%C3%A9mentaires.%20R%C3%A9f.%205c819beead" rel=noreferrer>Me retrouver sur WhatsApp</a>
+<small>Choisis le contact d’Amel dans WhatsApp.</small></main>
+<script src="static/form.js"></script>
+</body></html>

@@ -1,0 +1,362 @@
+{
+  "q": {
+    "prenom": [
+      1,
+      "Prénom",
+      [],
+      false,
+      ""
+    ],
+    "nom": [
+      1,
+      "Nom",
+      [],
+      false,
+      ""
+    ],
+    "tel": [
+      1,
+      "Numéro de téléphone",
+      [],
+      false,
+      ""
+    ],
+    "email": [
+      1,
+      "Adresse email",
+      [],
+      false,
+      ""
+    ],
+    "rue": [
+      1,
+      "Numéro et nom de rue",
+      [],
+      false,
+      ""
+    ],
+    "cp": [
+      1,
+      "Code postal",
+      [],
+      false,
+      ""
+    ],
+    "ville": [
+      1,
+      "Ville",
+      [],
+      false,
+      ""
+    ],
+    "complement": [
+      1,
+      "Complément d'adresse : bâtiment, entrée, appartement…",
+      [],
+      false,
+      ""
+    ],
+    "service": [
+      2,
+      "Quelle prestation souhaites-tu ?",
+      [
+        "L'Instant Coiffage",
+        "L'Instant Douceur",
+        "L'Instant Précieux",
+        "Le Rituel Essentiel",
+        "Le Rituel Apaisant",
+        "Le Rituel d'Exception",
+        "Coiffage sur mesure",
+        "J'aimerais être conseillée"
+      ],
+      false,
+      ""
+    ],
+    "conseil": [
+      2,
+      "Parle-moi de tes envies",
+      [],
+      false,
+      "Tu hésites entre plusieurs prestations ou tu ne sais pas encore laquelle te conviendrait le mieux ? Raconte-moi ce que tu recherches et pose-moi toutes tes questions. Je pourrai ainsi te conseiller et te proposer la prestation la plus adaptée à tes besoins."
+    ],
+    "avec": [
+      2,
+      "Souhaites-tu également une coupe ?",
+      [
+        "Oui",
+        "Non",
+        "Je ne sais pas encore"
+      ],
+      false,
+      ""
+    ],
+    "longueur": [
+      2,
+      "Quelle est la longueur de tes cheveux ?",
+      [
+        "Courts",
+        "Mi-longs",
+        "Longs",
+        "Très longs"
+      ],
+      false,
+      ""
+    ],
+    "nature": [
+      2,
+      "Quelle est la nature de tes cheveux au naturel ?",
+      [
+        "Lisses",
+        "Ondulés",
+        "Bouclés",
+        "Frisés",
+        "Crépus",
+        "Je ne sais pas"
+      ],
+      false,
+      ""
+    ],
+    "densite": [
+      2,
+      "Comment décrirais-tu ta chevelure ?",
+      [
+        "Peu dense",
+        "Moyennement dense",
+        "Très dense",
+        "Je ne sais pas"
+      ],
+      false,
+      ""
+    ],
+    "densite_autre": [
+      2,
+      "Décris-moi tes cheveux avec tes mots",
+      [],
+      false,
+      "Si tu le souhaites, décris-moi simplement tes cheveux avec tes propres mots. Sinon, aucun souci, nous en discuterons ensemble."
+    ],
+    "coiffage": [
+      2,
+      "Quel résultat souhaites-tu obtenir en termes de coiffage ?",
+      [
+        "Lisse",
+        "Souplesse et mouvement",
+        "Wavy",
+        "Boucles",
+        "Volume",
+        "Attache ou tresse",
+        "J'aimerais être conseillée"
+      ],
+      true,
+      "Pense au rendu de ton brushing : volume, mouvement, douceur, lissage, ondulations…"
+    ],
+    "coiffage_conseil": [
+      2,
+      "Parle-moi du coiffage dont tu as envie",
+      [],
+      false,
+      "Si tu le souhaites, décris-moi le résultat que tu aimerais obtenir, même s'il ne figure pas parmi les choix proposés. Tu peux aussi laisser ce champ vide, nous en discuterons ensemble."
+    ],
+    "envies": [
+      2,
+      "Des envies ou des précisions particulières ?",
+      [],
+      false,
+      "Décris en quelques mots ce que tu souhaites obtenir ou, au contraire, ce que tu souhaites éviter."
+    ],
+    "coupe": [
+      2,
+      "Quel résultat souhaites-tu obtenir en termes de coupe ?",
+      [],
+      false,
+      "Décris en quelques mots la coupe que tu souhaites réaliser. Si tu as du mal à exprimer tes envies, tu peux simplement me transmettre une photo d'inspiration."
+    ],
+    "logement": [
+      3,
+      "Tu habites dans une maison, un appartement ou un autre type de logement ?",
+      [
+        "Maison",
+        "Appartement",
+        "Autre"
+      ],
+      false,
+      ""
+    ],
+    "logement_autre": [
+      3,
+      "Dans quel type de lieu se déroulera le rendez-vous ?",
+      [],
+      false,
+      ""
+    ],
+    "etage": [
+      3,
+      "À quel étage se situe ton logement ?",
+      [
+        "Rez-de-chaussée",
+        "1er étage",
+        "2e étage",
+        "3e étage",
+        "4e étage",
+        "5e étage ou plus"
+      ],
+      false,
+      ""
+    ],
+    "marches": [
+      3,
+      "Y a-t-il des marches ou des escaliers à franchir entre la rue et ta porte ?",
+      [
+        "Aucune marche",
+        "Quelques marches",
+        "Un escalier",
+        "Autre"
+      ],
+      true,
+      ""
+    ],
+    "marches_autre": [
+      3,
+      "Peux-tu préciser comment accéder à ta porte ?",
+      [],
+      false,
+      ""
+    ],
+    "ascenseur": [
+      3,
+      "Y a-t-il un ascenseur que je peux utiliser pour accéder à ton logement ?",
+      [
+        "Oui",
+        "Non"
+      ],
+      false,
+      ""
+    ],
+    "parking": [
+      3,
+      "Quelles sont les possibilités de stationnement ?",
+      [
+        "Stationnement privé disponible",
+        "Stationnement gratuit",
+        "Stationnement payant",
+        "Stationnement difficile",
+        "Je ne sais pas",
+        "Autre"
+      ],
+      true,
+      ""
+    ],
+    "parking_autre": [
+      3,
+      "Où pourrai-je me garer ?",
+      [],
+      false,
+      "Facultatif"
+    ],
+    "animaux": [
+      3,
+      "Des animaux seront-ils présents lors de notre rendez-vous ?",
+      [
+        "Non",
+        "Chat",
+        "Chien",
+        "Autre"
+      ],
+      true,
+      ""
+    ],
+    "animaux_autre": [
+      3,
+      "Quel autre animal sera présent ?",
+      [],
+      false,
+      "Facultatif"
+    ],
+    "details": [
+      3,
+      "Y a-t-il des particularités à me signaler ?",
+      [],
+      false,
+      "Accessibilité, installation, stationnement ou toute autre information utile à la préparation de notre rendez-vous."
+    ],
+    "jours": [
+      4,
+      "Quels jours te conviendraient le mieux ?",
+      [
+        "Lundi",
+        "Mardi",
+        "Mercredi",
+        "Jeudi",
+        "Vendredi",
+        "Je suis flexible"
+      ],
+      true,
+      ""
+    ],
+    "moment": [
+      4,
+      "À quel moment de la journée ?",
+      [
+        "Matin",
+        "Après-midi",
+        "Je suis flexible"
+      ],
+      true,
+      ""
+    ],
+    "date": [
+      4,
+      "Une date précise ou une préférence horaire ?",
+      [],
+      false,
+      ""
+    ],
+    "source": [
+      4,
+      "Comment as-tu découvert Amel & Vous ?",
+      [
+        "Instagram",
+        "Google",
+        "Recommandation",
+        "Flyer",
+        "Autre"
+      ],
+      false,
+      ""
+    ],
+    "source_autre": [
+      4,
+      "Peux-tu préciser comment tu as découvert Amel & Vous ?",
+      [],
+      false,
+      ""
+    ]
+  },
+  "cat": [
+    "Une petite attention avant notre rendez-vous…",
+    "Les chats et moi sommes amis, mais de loin.",
+    "Si tu en possèdes un, je te remercie de bien vouloir l'installer dans une pièce séparée pendant toute la durée de notre rendez-vous.",
+    "Merci pour ta compréhension. 🤍"
+  ],
+  "photos": [
+    "Pour m'aider à mieux comprendre tes envies, tu peux me transmettre une photo récente de tes cheveux, ainsi que des photos des résultats que tu souhaites obtenir ou éviter.",
+    "Tu pourras également me transmettre tes photos directement sur WhatsApp après l'envoi de ta demande."
+  ],
+  "news": "Je souhaite recevoir les conseils capillaires, les nouveautés et les attentions exclusives d'Amel & Vous par email.",
+  "status": [
+    "Nouvelle demande",
+    "En cours de traitement",
+    "En attente de réponse",
+    "Créneau proposé",
+    "Rendez-vous confirmé",
+    "Rendez-vous réalisé",
+    "Rendez-vous reporté",
+    "Rendez-vous annulé",
+    "Demande non aboutie"
+  ],
+  "requiredDetails": [
+    "logement_autre",
+    "marches_autre",
+    "source_autre"
+  ]
+}
